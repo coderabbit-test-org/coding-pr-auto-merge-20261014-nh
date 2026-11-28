@@ -6,6 +6,8 @@ reviews:
   auto_review:
     enabled: true
     drafts: false
+    base_branches:
+      - codex/rev1157-config-baseline-20261127
   path_instructions:
     - path: src/config.js
       instructions: |
