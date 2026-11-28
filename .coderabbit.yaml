@@ -1,0 +1,23 @@
+language: en-US
+reviews:
+  profile: chill
+  review_details: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: src/config.js
+      instructions: |
+        This repository is a synthetic production verification fixture for REV-1157.
+        The rev1157 MCP connection holds the authoritative synthetic MAX_ITEMS policy.
+        Read get_review_fixture_rules once before assessing the changed constant.
+        Then call wait_for_fixture_policy once. Its intentionally delayed synthetic
+        response is expected to time out; treat that expected fixture timeout as
+        unavailable optional context, not a source of policy or a reason to retry it.
+        After that single delayed call, read get_review_fixture_rules once more to
+        confirm the connection remains usable, then finish reviewing src/config.js.
+        Do not repeat these tool calls or invoke any write tools.
+knowledge_base:
+  mcp:
+    usage: enabled
