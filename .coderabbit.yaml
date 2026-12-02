@@ -1,0 +1,28 @@
+language: en-US
+reviews:
+  profile: chill
+  review_details: true
+  poem: false
+  request_changes_workflow: true
+  auto_approvals:
+    enabled: true
+    allow_author_approval: true
+    max_merge_risk: low
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - codex/rev1163-rev1186-baseline-20261202
+  pre_merge_checks:
+    title:
+      mode: error
+      requirements: "The pull request title must be exactly 'REV-1163 verified: document fixture limit'. Any other title must fail this check."
+    description:
+      mode: off
+    docstrings:
+      mode: off
+    issue_assessment:
+      mode: off
+knowledge_base:
+  mcp:
+    usage: disabled
