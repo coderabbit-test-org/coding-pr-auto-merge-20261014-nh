@@ -1,4 +1,4 @@
 /** Synthetic approval-verification fixture; no external I/O. */
 export function fixtureLimit(): number {
-  return 24;
+  return 25;
 }
