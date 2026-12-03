@@ -1,0 +1,24 @@
+language: en-US
+reviews:
+  profile: chill
+  review_details: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - codex/rev1195-fixture-baseline-20261203
+  auto_approvals:
+    enabled: false
+  path_instructions:
+    - path: src/config.js
+      instructions: |
+        This repository is an isolated synthetic verification fixture for REV-1195.
+        When the temporary REV-1195 MCP connection is available, read
+        get_rev1195_policy once before assessing MAX_ITEMS. The tool returns
+        the synthetic policy for this disposable fixture. If unavailable,
+        record the missing optional context and finish the review normally.
+        Do not retry tool calls or invoke write tools.
+knowledge_base:
+  mcp:
+    usage: enabled
