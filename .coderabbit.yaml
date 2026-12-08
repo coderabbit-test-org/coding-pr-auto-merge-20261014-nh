@@ -1,0 +1,21 @@
+language: en-US
+reviews:
+  profile: chill
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - codex/pr126155-baseline-20261207
+  auto_approvals:
+    enabled: false
+  path_instructions:
+    - path: src/config.js
+      instructions: |
+        This is a disposable synthetic MCP recovery verification fixture.
+        Read get_pr126155_transient_policy and get_pr126155_persistent_policy
+        once each when available. They report the synthetic MAX_ITEMS policy.
+        Report unavailable optional context without retrying calls or using write tools.
+knowledge_base:
+  mcp:
+    usage: enabled
