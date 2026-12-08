@@ -1,0 +1,7 @@
+language: en-US
+reviews:
+  profile: chill
+  path_filters:
+    - "**"
+  auto_review:
+    enabled: true
